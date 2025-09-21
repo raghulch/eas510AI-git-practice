@@ -1,0 +1,55 @@
+# Python cache and compiled files
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter and Colab artifacts
+.ipynb_checkpoints/
+.colab/
+*.nbconvert/
+
+# Data folders and temporary files
+data_raw/
+data_temp/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.db
+
+# Machine learning models and outputs
+models/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pickle
+*.h5
+
+# Logs and experiment tracking
+logs/
+wandb/
+mlruns/
+tensorboard/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Editor and system files
+.vscode/
+.idea/
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
