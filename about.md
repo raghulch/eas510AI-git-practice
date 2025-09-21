@@ -1,0 +1,1 @@
+I have a strong interest in AI, data science, and application of machines through ML.I also enjoy using data-driven methods to solve problems in the real world regardless whether that is forecasting, optimizing, or even natural language processing.I like to work where research meet action, often translating ideas into systems that will be relevant and impactful.
